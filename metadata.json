@@ -1,0 +1,6 @@
+{
+  "name": "AttentionLab — NMT Attention Visualizer",
+  "description": "Interactive neural machine translation attention visualizer powered by a trained 2-layer bidirectional GRU sequence-to-sequence model with 4-head attention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
